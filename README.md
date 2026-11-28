@@ -32,7 +32,8 @@ Presets (the regions studied so far):
 | `echigo` | 37.55, 138.80, 37.85, 139.10 | natural-levee belt of the Echigo plain |
 | `ishikari` | 42.95, 141.25, 43.35, 141.90 | Sapporo–Ebetsu–Iwamizawa (settled from the 1870s) |
 
-The first run of a bbox is dominated by tile downloads at 3 requests/s. Later runs reuse the cache.
+The first run of `hokusei` from an empty cache took 13 minutes (about 2,000 tile requests at 3/s, then 1.5 minutes
+of modelling). Later runs reuse the cache.
 
 Options worth knowing (`--help` lists all):
 
